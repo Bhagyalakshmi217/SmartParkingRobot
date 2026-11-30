@@ -226,7 +226,7 @@ It provides an interactive environment for understanding how computer vision and
 
 ## Author
 
-Bhagyalakshmi
+**Bhagyalakshmi**
 Final Year Student – Information Science and Engineering  
 Presidency University, Bengaluru, India
 
