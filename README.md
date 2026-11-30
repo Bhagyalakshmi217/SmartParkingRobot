@@ -81,29 +81,7 @@ The system follows a sequential workflow:
 9. Output: Display detection and navigation results through the Streamlit dashboard.
 
 ## Project Structure
-
-
-SmartParkingRobot/
-│
-├── app.py
-├── safe_robot_app.py
-├── main.py
-├── robot_navigation.py
-├── select_slots.py
-├── parking_slots.json
-├── yolo11n.pt
-│
-├── data/
-│   ├── images/
-│   │   └── parking.jpg
-│   │
-│   └── videos/
-│       └── parking_vid.mp4
-│
-└── README.md
-
-
-
+<img width="282" height="445" alt="image" src="https://github.com/user-attachments/assets/6cb4450f-5052-4c4d-90f4-29c6fef58702" />
 
 ## Installation and Setup
 
